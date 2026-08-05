@@ -64,7 +64,7 @@ Instead of displaying a Mermaid diagram directly inside the README, you can view
 
 📌 **Pipeline Diagram**
 
-https://www.mermaidchart.com/raw/7d7fef73-2a43-4f3b-b89c-0b56d7fcd001
+[https://www.mermaidchart.com/raw/7d7fef73-2a43-4f3b-b89c-0b56d7fcd001](https://1drv.ms/i/c/4a12536286d55a76/IQD7Nt2MTz6ZSaob8ZqUOFXiAUVmJNBIzGu0G_bd-kXy6mY?e=fTpY0p)
 
 *(Replace the link above with your own MermaidChart or GitHub-hosted diagram if needed.)*
 
