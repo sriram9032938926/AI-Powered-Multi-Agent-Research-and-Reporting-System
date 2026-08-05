@@ -1,4 +1,4 @@
-# 🧠 AI Research Pipeline
+# 🧠AI-Powered-Multi-Agent-Research-and-Reporting-System
 
 > **An AI-powered multi-agent research assistant that searches the web, reads trusted sources, writes structured reports, and reviews its own work—all in one seamless workflow.**
 
